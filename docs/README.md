@@ -16,7 +16,7 @@ python3 -m http.server 4173 --directory docs
 
 В GitHub откройте **Settings → Pages → Build and deployment → Source → GitHub Actions**. Workflow `.github/workflows/pages.yml` публикует только `docs/` после изменений в `main`. Его также можно запустить вручную через **Actions → Deploy demo to GitHub Pages → Run workflow**.
 
-Адрес сайта после успешного деплоя: https://tawerka111.github.io/vkusvill-codex-marketplace/.
+Адрес сайта после успешного деплоя: https://dadg-tech.github.io/vkusvill-codex-marketplace/.
 
 ## Проверка после изменений
 

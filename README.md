@@ -1,5 +1,9 @@
 # Корзина · магазины для Codex
 
+[![Discussions](https://img.shields.io/badge/GitHub-Discussions-9cff48?style=flat-square&logo=github&logoColor=black)](https://github.com/dadg-tech/vkusvill-codex-marketplace/discussions) [![Support via Tribute](https://img.shields.io/badge/Support-Tribute-22b8ff?style=flat-square&logo=telegram&logoColor=white)](https://web.tribute.tg/d/WNc)
+
+> **Бесплатный открытый плагин — ставьте в Codex и пользуйтесь на здоровье!** Идеи по новым магазинам и фичам приветствуются в [Discussions](https://github.com/dadg-tech/vkusvill-codex-marketplace/discussions).
+
 Продуктовый список в существующем чате и панель для сравнения и планирования покупок по выбранным магазинам. Node.js и локальный сервер пользователю не нужны.
 
 **В этой ветке подготовлена версия 0.9.0; она не опубликована.** Работающий релиз 0.8.0 сохраняет прежние инструменты поиска, браузерного импорта и корзины ВкусВилла. Новые команды списка доступны только после отдельного выпуска сервера и при наличии в его схеме. Ссылки установки ниже ведут на `main`, а интерактивное демо показывает ранее опубликованный интерфейс.
@@ -9,7 +13,7 @@
 ## Установка через Codex
 
 1. Откройте **Plugins → Add plugin marketplace**.
-2. В **Source** вставьте `TaWerKa111/vkusvill-codex-marketplace`.
+2. В **Source** вставьте `dadg-tech/vkusvill-codex-marketplace`.
 3. В **Git ref** укажите `main`, **Sparse paths** оставьте пустым.
 4. Нажмите **Add marketplace** и установите **Корзина · магазины**.
 5. [Откройте панель](codex://plugins/vkusvill-cart@vkusvill-cloud/app/cart_browse).
@@ -17,7 +21,7 @@
 Альтернатива через CLI:
 
 ```sh
-codex plugin marketplace add TaWerKa111/vkusvill-codex-marketplace --ref main
+codex plugin marketplace add dadg-tech/vkusvill-codex-marketplace --ref main
 codex plugin add vkusvill-cart@vkusvill-cloud
 ```
 
@@ -113,3 +117,10 @@ Workflow `validate.yml` запускает проверки пакета на pu
 
 Перед выпуском изменений серверной логики в репозитории реализации необходимо дополнительно проверить реальное подключение MCP, схемы инструментов, импорт в панели, повторные ответы, смену города/точки/количества и миграцию локальных данных. Исторические 11 тестов версии 0.3.0 не заменяют такую проверку текущего релиза. Изменения в ветке разработки не считаются опубликованным обновлением плагина.
 
+---
+
+## Поддержать проект
+
+Плагин полностью бесплатный и открытый — пользуйтесь, делитесь с друзьями и предлагайте улучшения.
+
+Если он помогает экономить время и деньги на продуктах, можно угостить автора кофе через **[Tribute](https://web.tribute.tg/d/WNc)** ([открыть в Telegram](https://t.me/tribute/app?startapp=dWNc)) ☕

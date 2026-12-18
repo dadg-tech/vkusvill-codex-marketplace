@@ -119,6 +119,17 @@ Workflow `validate.yml` запускает проверки пакета на pu
 
 ---
 
+## Другие проекты DADG Labs
+
+- [LocalLLMBar](https://github.com/dadg-tech/LocalLLMBar) — Мониторинг и выгрузка локальных моделей на Apple Silicon
+- [MicPin (SteadyMic)](https://github.com/TaWerKa111/MicPin) — Фиксация выбранного микрофона при подключении AirPods
+- [handy-ru-mlx](https://github.com/dadg-tech/handy-ru-mlx) — Локальная диктовка на русском для Apple Silicon
+- [local-kb](https://github.com/dadg-tech/local-kb) — Локальная база знаний для агентов разработки
+- [sync-harnesses](https://github.com/dadg-tech/sync-harnesses) — Синхронизация правил и настроек MCP для агентов
+- [Check-in MCP](https://github.com/dadg-tech/checkin-mcp) — Доступ на чтение к гаражу Check-in через MCP
+
+[Все проекты DADG Labs](https://dadg-tech.github.io)
+
 ## Поддержать проект
 
 Плагин полностью бесплатный и открытый — пользуйтесь, делитесь с друзьями и предлагайте улучшения.
